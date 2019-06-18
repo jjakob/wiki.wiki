@@ -141,9 +141,18 @@ blkid /dev/newroot
 blkid /dev/newhome
 mkswap -L pureos-swap /dev/newswap
 ```
+
 ```vim /etc/fstab``` (delete boot entry, update root and swap UUIDs with output from bklid, optional: add new home entry)
+
 ```blkid /dev/sdX#```
+
 ```vim /etc/crypttab``` add ```crypto-sdX# PARTUUID=... none luks``` if not already there, or update the UUID/PARTUUID with the one from above blkid.
+
+```vim /etc/initramfs-tools/conf.d/cryptsetup```: make sure it contains:
+```
+CRYPTSETUP=yes
+export CRYPTSeTUP
+```
 
 
 #### 6.5) do step 7 now if you prefer
@@ -175,11 +184,10 @@ cryptsetup luksAddKey /dev/sdX# /etc/cryptkeys/sdX#.key
 
 vim /etc/cryptsetup-initramfs/conf-hook (set KEYFILE_PATTERN="/etc/cryptkeys/*.key")
 vim /etc/initramfs-tools/initramfs.conf (add UMASK=0077)
-check that you have /etc/initramfs-tools/conf.d/cryptsetup and CRYPTSETUP=yes
 vim /etc/crypttab (change to "crypto-sdX# PARTUUID=... /etc/cryptkeys/sdX#.key luks")
 update-initramfs -u -k all
 ```
 
-Sources
-https://wiki.archlinux.org/index.php/Dm-crypt/Device_encryption#With_a_keyfile_embedded_in_the_initramfs
-https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=839994
+### Sources
+- https://wiki.archlinux.org/index.php/Dm-crypt/Device_encryption#With_a_keyfile_embedded_in_the_initramfs
+- https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=839994
