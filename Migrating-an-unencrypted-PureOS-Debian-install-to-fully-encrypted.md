@@ -1,5 +1,3 @@
-#  Migrating an unencrypted PureOS/Debian install to fully encrypted
-
 The PureOS installer has an important weakness that is shared with many other distributions. When installing with full disk encryption, it creates an unencrypted /boot. This allows attackers to tamper with your linux image and initramfs even without decrypting the root partition, which is a serious weakness. It may allow injecting keyloggers, stealing your encryption passphrase and sending it to the attacker via the network, and many other attacks.
 
 There is no reason today to not have an encrypted /boot. GRUB2 supports decrypting LUKS and LVM since (x year). Before that, there was a legitimate reason to have an unencrypted boot, since that was the only way to make it work, but today it's a security flaw.
