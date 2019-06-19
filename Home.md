@@ -1,3 +1,13 @@
+# jjakob's wiki
+
+## Guides
+#### GNU/Linux
+- [Migrating an unencrypted PureOS/Debian install to fully encrypted](/jjakob/wiki/wiki/Migrating-an-unencrypted-PureOS-Debian-install-to-fully-encrypted)
+
+
+***
+
+```
     Copyright (C)  2019 Jernej Jakob <jernej.jakob@gmail.com>.
     Permission is granted to copy, distribute and/or modify this document
     under the terms of the GNU Free Documentation License, Version 1.3
@@ -5,3 +15,4 @@
     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
     A copy of the license is included in the section entitled "GNU
     Free Documentation License".
+```
