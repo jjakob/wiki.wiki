@@ -3,7 +3,7 @@
 ## Guides
 #### GNU/Linux
 - [Migrating an unencrypted PureOS/Debian install to fully encrypted](/jjakob/wiki/wiki/Migrating-an-unencrypted-PureOS-Debian-install-to-fully-encrypted)
-
+- [Disable systemd-resolved, replace with resolvconf (works with dhclient)](/jjakob/wiki/wiki/Disable-systemd-resolved,-replace-with-resolvconf-(works-with-dhclient))
 
 ***
 
