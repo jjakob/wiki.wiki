@@ -9,7 +9,7 @@
 
 #### Hardware
 
-- [How to fix LSI SAS BIOS freezing when booting](/jjakob/wiki/wiki/How-to-fix-LSI-SAS-BIOS-freezing-when-booting)
+- [How to fix LSI SAS BIOS freezing when booting](/jjakob/wiki/wiki/Hardware/How-to-fix-LSI-SAS-BIOS-freezing-when-booting)
 
 ***
 
